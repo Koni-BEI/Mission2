@@ -1,16 +1,15 @@
-0
-<!-- Still need to add the form and formatting the last section
-Also need to check the last 2 accordion having differnt hover effect from the first section -->
-
-
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <link rel="stylesheet" href="Mission1.css" />
+        <link rel="stylesheet" href="Mission2.css" />
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&display=swap" rel="stylesheet">
-             
+       
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+        <script src="script.js" defer></script>
+        
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>ML</title>
@@ -30,7 +29,7 @@ Also need to check the last 2 accordion having differnt hover effect from the fi
             <h1 class="typewriter-h1">Machine Learning</h1>
     
             <br>
-            <p class="typewriter-p">From novice to ......+novice?</p>
+            <p class="typewriter-p">From novice to ......<span id="spanp">+</span> novice?</p>
             </div>
         </div>
 
@@ -43,6 +42,7 @@ Also need to check the last 2 accordion having differnt hover effect from the fi
                 <a href="#foundations">Foundations</a>
                 <a href="#algorithms">Algorithms</a>
                 <a href="#applications">Applications</a>
+                <span id="clock"></span>
             </nav>
                
         </header>
@@ -53,6 +53,7 @@ Also need to check the last 2 accordion having differnt hover effect from the fi
 
         <section id="HUB">
                 <h1 class="title-hub">Welcome to the Machine Learning HUB</h1>
+                <p id="greeting"></p>
 
             <div class="container">
                 <div class="card">
@@ -158,10 +159,15 @@ Also need to check the last 2 accordion having differnt hover effect from the fi
             </div>
                         </div>
 
-                        <div class="card-summary">
-                <div class="summary">
-            <h3> In summary, we could say...</h3>
+
+           <!--SUMMARY SECTION-->
+
+            <div class="card-summary">
+                
+            <h3 class="summary-trigger"> In summary, we could say...</h3>
+            <div class="summary-overlay">
             <p>Mastering the foundations is the difference between someone who just runs code and someone who understands why the code works. This is where the journey from 'User' to 'Builder' begins.</p>
+            </div>
             </div>
         </section>            
         
@@ -241,9 +247,16 @@ Also need to check the last 2 accordion having differnt hover effect from the fi
                     </div>
                     </div>
 
-                <h3>The take away?</h3>
+                <!--SUMMARY--------->
+                
+                <div class="card-summary">
+                    <h3 class="summary-trigger">The take away?</h3>
+                    <div class="summary-overlay">
                 <p>Algorithms are the recipes of AI. Whether we are guiding the machine with labels or letting it discover its own path, the goal remains the same: turning raw data into intelligent action.</p>
-        </section>  
+                </div>
+                </div>        
+        
+            </section>  
 
 
         <!-- TRYING A DIFFERENT STYLE, SO YOU CAN SCROLL SIDEWAYS FOR THE APPLICATIONS SECTION -->
@@ -255,43 +268,40 @@ Also need to check the last 2 accordion having differnt hover effect from the fi
             <div class="carousel-wrapper">
 
                 <div class="carousel">
+                    <img class="carousel-card" src="slide-01.jpg">
+                    <img class="carousel-card" src="slide-02.jpg">
+                    <img class="carousel-card" src="slide-03.jpg">
+                    <img class="carousel-card" src="slide-04.jpg">
+                    <img class="carousel-card" src="slide-05.jpg">
+                    <img class="carousel-card" src="slide-06.jpg">
+                    <img class="carousel-card" src="slide-07.jpg">
+                    <img class="carousel-card" src="slide-08.jpg">
+                    <img class="carousel-card" src="slide-09.jpg">
+                    <img class="carousel-card" src="slide-10.jpg">
+                    <img class="carousel-card" src="slide-11.jpg">
+                    <img class="carousel-card" src="slide-12.jpg">
+                    <img class="carousel-card" src="slide-13.jpg">
+                    
 
-                    <div class="carousel-card" id="first">
-                        <h3>Natural Language Processing (NLP)</h3>
-                        <p>NLP is the bridge between human language and machine computation. It allows AI to "read" and understand text by breaking it down into mathematical vectors.</p>
-                        <ul>
-                            <li>Sentiment Analysis: Automatically determining if a piece of text (like a product review or a scientific abstract) is positive, negative, or neutral.</li>
-                            <li>Named Entity Recognition (NER): Training a model to scan a document and pull out specific names, dates, or chemical compounds.</li>
-                            <li>The Goal: Moving beyond simple keyword searches to understanding the context and intent behind human language.</li>
-                        </ul>
-                    </div>
-
-                    <div class="carousel-card" id="second">
-                        <h3>Computer Vision (CV)</h3>
-                        <p>Computer Vision gives machines "eyes." By using Convolutional Neural Networks (CNNs), models can identify patterns in pixel data to recognize objects, faces, and even complex environments.</p>
-                        <ul>
-                            <li>Object Detection: Identifying specific items within a frame and drawing "bounding boxes" around them (e.g., identifying individual ingredients in a warehouse photo).</li>
-                            <li>Image Classification: Determining the primary subject of a photo—essential for everything from medical diagnostics to autonomous vehicles.</li>
-                            <li>The Goal: Enabling machines to interpret and react to the physical world with high accuracy.</li>
-                        </ul>
-                    </div>
-                
-                    <div class="carousel-card" id="third">
-                        <h3>Agentic AI & RAG (The Frontier)</h3>
-                        <p>This represents the cutting edge of AI. Instead of just answering questions, Agents can use tools and access external knowledge to perform complex tasks.</p>
-                        <ul>
-                            <li>Retrieval-Augmented Generation (RAG): This technique "grounds" an AI model in reality. Instead of relying on its memory (which can lead to hallucinations), the model searches through a specific database of peer-reviewed literature or technical documents to provide factual, cited answers.</li>
-                            <li>Autonomous Agents: Systems that can plan multi-step research tasks, such as monitoring safety profiles of ingredients or summarizing global regulatory updates.</li>
-                            <li>The Goal: Creating specialized, reliable AI systems that act as expert researchers rather than just conversationalists.</li>
-                        </ul>
-                    </div>
+                <!--Button for carousel-->
+                </div>    
+                <div class="carousel-nav">
+                    <button class="carousel-btn" id="prevBtn">← Prev</button>
+                    <button class="carousel-btn" id="nextBtn">Next →</button>
                 </div>
             </div>
 
-                            
-                <h3> So what?</h3>
-                <p>Applications are where the magic meets reality. By combining NLP, Computer Vision, and Agentic workflows, we aren't just building 'smart' programs—we are building tools that can analyze the world and assist humans in solving complex, data-driven challenges.</p>
-        </section>        
+
+            <!--SUMMARY---------->
+
+            <div class="card-summary">
+                <h3 class="summary-trigger"> So what?</h3>
+                <div class="summary-overlay">
+                <p>Applications are where the magic meets reality. By combining NLP, Computer Vision, and Agentic workflows, we aren't just building 'smart' programs, we are building tools that can analyze the world and assist humans in solving complex, data-driven challenges.</p>
+            </div>
+            </div>        
+        
+            </section>        
     </main>
 
      <form action="mailto:bei.koni@gmail.com" method="post" autocomplete="on" enctype="text/plain">
@@ -340,13 +350,8 @@ Also need to check the last 2 accordion having differnt hover effect from the fi
         </form>
 
     <footer class="footer">
-        <p> Work in progress. Review and updated May 2026 @Koni</p>
+        <p> Work in progress -Miss2. Review and updated May 2026 @Koni</p>
     </footer>
         
-
-
-        <!-- ======= USED FOR THE TRANSITIONS DEMO ======= -->
-        <div>Samosa Chaat</div>
-
     </body>
 </html>
