@@ -1,0 +1,352 @@
+0
+<!-- Still need to add the form and formatting the last section
+Also need to check the last 2 accordion having differnt hover effect from the first section -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="Mission1.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&display=swap" rel="stylesheet">
+             
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ML</title>
+       
+    </head>
+    
+<!-- Hero section -->
+
+    <body>
+        <div class="hero-section">
+            <video autoplay muted loop class="background-video">
+                <source src="background.mp4" type="video/mp4"></video>
+               
+                
+        <div class="hero-content">
+            
+            <h1 class="typewriter-h1">Machine Learning</h1>
+    
+            <br>
+            <p class="typewriter-p">From novice to ......+novice?</p>
+            </div>
+        </div>
+
+<!-- NAV BAR, STAYS FIXED ON THE PAGE ALL TIME -->
+
+        <header>
+
+            <nav class="navbar">
+                <a href="#">Home</a>
+                <a href="#foundations">Foundations</a>
+                <a href="#algorithms">Algorithms</a>
+                <a href="#applications">Applications</a>
+            </nav>
+               
+        </header>
+
+    <!-- CONTENT -->
+<!--  SORT OF AN INTRODUCTION TO THE PAGE -->
+    <main>
+
+        <section id="HUB">
+                <h1 class="title-hub">Welcome to the Machine Learning HUB</h1>
+
+            <div class="container">
+                <div class="card">
+                    <div class="face face1">
+                        <div class="content">
+                            <p>ML is the science of teaching computers to learn from data — without being explicitly programmed. Instead of writing rules, you show the machine examples until it figures out the pattern itself.</p>
+                </div>
+            </div>
+
+            <div class="face face2">
+                <h2>What's Machine Learning?</h2>
+            </div>
+            </div>
+
+            <div class="card">
+                <div class="face face1">
+                    <div class="content">
+                        
+                        <p>Every recommendation you see, every fraud alert your bank sends, every autocomplete suggestion — that's ML running silently in the background. It's already everywhere. Understanding it means you stop being a user and start being a builder.</p>
+                        </div>
+                        </div>
+                        <div class="face face2">
+                            <h2>Why does it matter?</h2>
+                            </div>
+                            </div>
+                <div class="card">
+                    <div class="face face1">
+                        <div class="content">
+                            
+                            <p>Data goes in. Math happens. Predictions come out. More specifically: you feed a model examples, it makes guesses, it measures how wrong it was, and it adjusts. Repeat millions of times. That's learning.</p>
+                            </div>
+                            </div>
+                    <div class="face face2">
+                        <h2>How does it actually work?</h2>
+                        </div>
+                        </div>
+                <div class="card">
+                    <div class="face face1">
+                        <div class="content">
+                            
+                            <p>Three sections. Foundations cover the math and tools. Algorithms cover the methods. Applications show where it all lands in the real world. No fluff — just the concepts that actually matter.</p>
+                            </div>
+                            </div>
+                    <div class="face face2">
+                        <h2>What to expect here?</h2>
+                        </div>
+                        </div>
+            </div>
+
+                    <!-- CONTENT DIVIDED IN 3 MAIN SECTIONS -->
+                    <!-- FOUNDATIONS, DISPLAYED AS COLUMNS OR CARDS -->
+        </section>
+        <section id="foundations" class="full-page">
+            <h2 class="title-content"> FOUNDATIONS</h2>
+            <p class="section-intro"> We should establish that Machine Learning isn't magic. But,
+                it's a structured discipline built on three specific pillars
+            </p>
+            <div class="cards-container">
+                <div class="cards">
+                    
+           
+            <h3> The Mathematical Engine </h3>
+            <p> Machine Learning algorithms don't "see" data; they compute it. To understand how models learn, you have to speak the language of mathematics.</p>
+            <ul>
+                <li>Linear Algebra: This is how we represent data. Every image, sentence, or spreadsheet is converted into Tensors (multi-dimensional arrays). We use operations like the Dot Product to find relationships between these data points.</li>
+                <br>
+                <li>Calculus: This is how models improve. We use Derivatives and Gradients to calculate the "error" or "loss" of a prediction. By following the gradient downwards (Gradient Descent), the model slowly "learns" the correct answers. </li>
+                <br>
+                <li>Statistics & Probability: This is how we handle uncertainty. ML models don't give 100% certain answers; they provide a probability. Statistics help us understand the distribution of our data and ensure our model isn't just "memorizing" noise (Overfitting).</li>
+            </ul>
+
+            </div>
+
+            <div class="cards-container">
+                <div class="cards">
+            <h3>The Python Ecosystem</h3>
+            <p>While the math is the engine, Python is the vehicle. It is the industry-standard language for AI because of its powerful library ecosystem that handles the heavy lifting.</p>
+            
+            <ul>
+                <li>NumPy: The foundation for all numerical computing. it allows us to perform lightning-fast mathematical operations on massive matrices and arrays.</li>
+                <br>
+                <li>Pandas: The "Excel of Python." It is essential for data manipulation, allowing us to slice, filter, and aggregate complex datasets with a few lines of code.</li>
+                <br>
+                <li>Matplotlib & Seaborn: Data visualization. Before we build a model, we must "see" the data. These tools help us find hidden patterns, outliers, and correlations through graphs and heatmaps.</li>
+            </ul>
+
+            </div>
+            </div>
+
+                        <div class="cards-container">
+                <div class="cards">
+            <h3>Data Preprocessing (The "Dirty Work")</h3>
+            <p>In the real world, data is messy, incomplete, and biased. A model is only as good as the data you feed it (Garbage In, Garbage Out). Data Preprocessing is the process of "cleaning" that data so the algorithm can understand it.</p>
+            
+            <ul>
+                <li>Cleaning: Handling missing values and removing "outliers" that might confuse the model.
+                <br><br>
+                <li>Feature Scaling: Ensuring all numbers are on a similar scale. For example, if one input is "Age" (0–100) and another is "Salary" (0–200,000), the model might think Salary is more important just because the numbers are bigger. We normalize them so they are both between 0 and 1.</li>
+                <br>
+                <li>Encoding: Computers can't read words like "Red" or "Blue." We use techniques like One-Hot Encoding to turn categories into numbers ($1s$ and $0s$) so the math can process them.</li>
+                </ul>   
+                
+            </div>
+                        </div>
+
+                        <div class="card-summary">
+                <div class="summary">
+            <h3> In summary, we could say...</h3>
+            <p>Mastering the foundations is the difference between someone who just runs code and someone who understands why the code works. This is where the journey from 'User' to 'Builder' begins.</p>
+            </div>
+        </section>            
+        
+
+        <!-- trying accordion style FOR THE ALGORITHMS SECTION -->
+
+
+        <section id="algorithms" class="full-page">
+                <h2 class="title-content"> THE ALGORITHMS</h2>
+                <p class="section-intro">Here is where the math from the foundations actually gets put to work. In this section, we are explaining the different "ways" a machine can learn.</p>
+                
+
+            <div class="accordion">
+                <details class="accordion-item">
+                    <summary class="accordion-header">
+                        <h3>Supervised Learning (The Guided Path)</h3>
+                    </summary>
+                    
+                <div class="accordion-body">
+                    <p>This is the most common form of ML. It’s like a student learning with a teacher who provides the answer key. You feed the model "labeled" data—input-output pairs—so it can learn the relationship between them.</p>
+                    <ul>
+                        <li>How it works: You give the model a thousand photos of cats labeled "Cat" and a thousand photos of dogs labeled "Dog." The model analyzes the pixels to find the patterns that distinguish the two.</li>
+                        <br>
+                        <li>Key Tasks: * Regression: Predicting a continuous number (like the future price of a house).</li>
+                        <br>
+                        <li>Classification: Predicting a discrete category (like whether an email is "Spam" or "Not Spam").</li>
+                        <br>
+                        <li>Popular Tools: Linear Regression, Decision Trees, and Support Vector Machines (SVM).</li>
+                        </ul>
+            
+                </div>
+                    </details>
+            
+
+            <div class="accordion-item">
+                <details class="accordion-item">
+                    <summary class="accordion-header">
+                        <h3>Unsupervised Learning (The Pattern Finder)</h3>
+                        </summary>
+                 
+
+                <div class="accordion-body">
+                    <p>Here, the model is left on its own. There are no labels and no "right answers." The goal is for the machine to find hidden structures or interesting patterns in raw data that a human might miss.</p>
+                    <ul>
+                        <li>How it works: Imagine dumping a massive pile of uncategorized customer purchase data into the model. It might notice that one group of people buys only organic vegetables while another buys mostly frozen meals, grouping them into "segments."</li>
+                        <br>
+                        <li>Key Tasks:
+                        <br>
+                        <li>Clustering: Grouping similar data points together (like customer segmentation).</li>
+                        <br>
+                        <li>Association: Discovering rules that describe your data (like "people who buy onions also buy potatoes").</li>
+                        <br>
+                        <li>Dimensionality Reduction: Simplifying complex data without losing the important parts.</li>
+                        <br>
+                        <li>Popular Tools: K-Means Clustering and Principal Component Analysis (PCA).</li>
+                    </ul>
+                    </div>
+                </details>
+
+                <div class="accordion-item">
+                    <details class="accordion-item">
+                        <summary class="accordion-header">
+                            <h3>Reinforcement Learning (The Reward System)</h3>
+                        </summary>
+
+                    <div class="accordion-body">
+                <p>This is the "Zero to Hero" favorite. It’s about teaching an "Agent" how to behave in an environment. It doesn't use a teacher; it uses Trial and Error.</p>
+                <lu>
+                    <li>How it works: Think of it like training a dog or a baby learning to walk. The agent takes an action; if it's a good move, it gets a "Reward" (+1). If it's a bad move, it gets a "Penalty" (-1). Over millions of repetitions, it learns the optimal strategy to maximize its score.</li>
+                    <br>
+                    <li>Real-World Use: This is the logic behind self-driving cars navigating traffic, robots learning to pick up fragile objects, and AI mastering complex games like Chess or Go.</li>
+                    <br>
+                    <li>Key Concepts: Agent, Environment, State, Action, and Reward.</li>
+                </lu>
+                    </div>
+                    </details>
+                    </div>
+                    </div>
+
+                <h3>The take away?</h3>
+                <p>Algorithms are the recipes of AI. Whether we are guiding the machine with labels or letting it discover its own path, the goal remains the same: turning raw data into intelligent action.</p>
+        </section>  
+
+
+        <!-- TRYING A DIFFERENT STYLE, SO YOU CAN SCROLL SIDEWAYS FOR THE APPLICATIONS SECTION -->
+
+        <section id="applications" class="full-page">
+            <h2 class="title-content">Real-World Applications</h2>
+                <p class="section-intro">Here we show how the math and algorithms actually solve problems. This is where the "Hero" part of the journey happens—transforming theory into tools that can read text, see images, and conduct research.</p>
+
+            <div class="carousel-wrapper">
+
+                <div class="carousel">
+
+                    <div class="carousel-card" id="first">
+                        <h3>Natural Language Processing (NLP)</h3>
+                        <p>NLP is the bridge between human language and machine computation. It allows AI to "read" and understand text by breaking it down into mathematical vectors.</p>
+                        <ul>
+                            <li>Sentiment Analysis: Automatically determining if a piece of text (like a product review or a scientific abstract) is positive, negative, or neutral.</li>
+                            <li>Named Entity Recognition (NER): Training a model to scan a document and pull out specific names, dates, or chemical compounds.</li>
+                            <li>The Goal: Moving beyond simple keyword searches to understanding the context and intent behind human language.</li>
+                        </ul>
+                    </div>
+
+                    <div class="carousel-card" id="second">
+                        <h3>Computer Vision (CV)</h3>
+                        <p>Computer Vision gives machines "eyes." By using Convolutional Neural Networks (CNNs), models can identify patterns in pixel data to recognize objects, faces, and even complex environments.</p>
+                        <ul>
+                            <li>Object Detection: Identifying specific items within a frame and drawing "bounding boxes" around them (e.g., identifying individual ingredients in a warehouse photo).</li>
+                            <li>Image Classification: Determining the primary subject of a photo—essential for everything from medical diagnostics to autonomous vehicles.</li>
+                            <li>The Goal: Enabling machines to interpret and react to the physical world with high accuracy.</li>
+                        </ul>
+                    </div>
+                
+                    <div class="carousel-card" id="third">
+                        <h3>Agentic AI & RAG (The Frontier)</h3>
+                        <p>This represents the cutting edge of AI. Instead of just answering questions, Agents can use tools and access external knowledge to perform complex tasks.</p>
+                        <ul>
+                            <li>Retrieval-Augmented Generation (RAG): This technique "grounds" an AI model in reality. Instead of relying on its memory (which can lead to hallucinations), the model searches through a specific database of peer-reviewed literature or technical documents to provide factual, cited answers.</li>
+                            <li>Autonomous Agents: Systems that can plan multi-step research tasks, such as monitoring safety profiles of ingredients or summarizing global regulatory updates.</li>
+                            <li>The Goal: Creating specialized, reliable AI systems that act as expert researchers rather than just conversationalists.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+                            
+                <h3> So what?</h3>
+                <p>Applications are where the magic meets reality. By combining NLP, Computer Vision, and Agentic workflows, we aren't just building 'smart' programs—we are building tools that can analyze the world and assist humans in solving complex, data-driven challenges.</p>
+        </section>        
+    </main>
+
+     <form action="mailto:bei.koni@gmail.com" method="post" autocomplete="on" enctype="text/plain">
+        
+
+            <fieldset>  
+                <legend>Get the Newsletter!</legend> <!-- tittle-->
+
+                <!-- FIRST INPUT FIELD -->
+                 <label class="name-contact">Name:</label>
+                 <input type="text" name="name" required placeholder="first name..."/>
+                 <br/><br/>
+    
+                
+                <label class="email-contact">Email:</label>
+                <input type="email" name="email" style="background-color: rgb(212, 165, 190); color: white;"/>
+                <br/><br/>
+
+                <!-- RADIO BUTTONS -->
+                <!-- <label style="color: red; font-size: 32px;" id="subject-label">Subject:</label> -->
+                <label id="subject-label">Your Interest:</label>
+                <br/>
+
+                <input type="radio" id="ml-form" name="subject" value="ml">
+                <label for="ml-form">Supervised Learning</label>
+                <br/>
+
+                <input type="radio" id="unsupervised" name="subject" value="unsupervised">
+                <label for="unsupervised">Unsupervised Learning</label>
+                <br/>
+
+                <input type="radio" id="other" name="subject" value="other">
+                <label for="other" >Applications</label>
+                <br/><br/>
+
+                <!-- MESSAGE -->
+                <label>Message:</label>
+                <br/>
+                <textarea name="message" placeholder="What can we help you with?"></textarea>
+                <br/><br/>
+    
+                <!-- SUBMIT BUTTON -->
+                <input type="submit" value="Submit" />   
+            </fieldset>
+
+        </form>
+
+    <footer class="footer">
+        <p> Work in progress. Review and updated May 2026 @Koni</p>
+    </footer>
+        
+
+
+        <!-- ======= USED FOR THE TRANSITIONS DEMO ======= -->
+        <div>Samosa Chaat</div>
+
+    </body>
+</html>
